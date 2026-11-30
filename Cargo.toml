@@ -6,11 +6,14 @@ license = "GPL-3.0-only"
 publish = false
 
 [lib]
-crate-type = ["cdylib"]
+crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-# wit-bindgen: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
-wit-bindgen = { version = "0.63", default-features = false, features = ["macros", "realloc"] }
+# SDK für PlanoraCAD-Plug-ins (MIT OR Apache-2.0), aus dem PlanoraCAD-Repo (Ordner sdk/).
+planora-plugin = { git = "https://github.com/KaelanTesseract/PlanoraCAD", rev = "efe7bfa97f68ec909e280f6f647a54daa5ddacc6" }
+
+[dev-dependencies]
+planora-plugin = { git = "https://github.com/KaelanTesseract/PlanoraCAD", rev = "efe7bfa97f68ec909e280f6f647a54daa5ddacc6", features = ["test-host"] }
 
 [profile.release]
 opt-level = "s"
