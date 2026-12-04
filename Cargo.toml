@@ -10,10 +10,10 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 # SDK für PlanoraCAD-Plug-ins (MIT OR Apache-2.0), aus dem PlanoraCAD-Repo (Ordner sdk/).
-planora-plugin = { git = "https://github.com/KaelanTesseract/PlanoraCAD", rev = "efe7bfa97f68ec909e280f6f647a54daa5ddacc6" }
+planora-plugin = { git = "https://github.com/KaelanTesseract/PlanoraCAD", rev = "5f52c0abd5a969f24f3bab46c702df48b690e955" }
 
 [dev-dependencies]
-planora-plugin = { git = "https://github.com/KaelanTesseract/PlanoraCAD", rev = "efe7bfa97f68ec909e280f6f647a54daa5ddacc6", features = ["test-host"] }
+planora-plugin = { git = "https://github.com/KaelanTesseract/PlanoraCAD", rev = "5f52c0abd5a969f24f3bab46c702df48b690e955", features = ["test-host"] }
 
 [profile.release]
 opt-level = "s"
